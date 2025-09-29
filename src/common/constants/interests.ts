@@ -1,8 +1,8 @@
 export const INTERESTS = [
-  'Darts',
-  'Snowboarding',
+  'Drawing',
+  'Dancing',
+  'Singing',
   'Vacation with friends',
   'Active leisure',
-  'Travelling',
   'Constantly learn something new',
 ];

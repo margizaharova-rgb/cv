@@ -1,35 +1,49 @@
 export const EDUCATION = [
   {
-    start: '2000',
-    end: '2011',
+    start: '2012',
+    end: '2021',
     degree: 'General Secondary Education',
-    school: 'Secondary School Number 9',
-    city: 'Lida',
-    description:
-      'Graduated from school with enhanced education in mathematics with an average grade 9.1',
-    details: [],
-  },
-  {
-    start: '2011',
-    end: '2016',
-    degree: 'Higher Education',
-    school: 'Military Academy Of The Republic Of Belarus',
+    school: 'Secondary School Number 208',
     city: 'Minsk',
-    description:
-      'Graduate of the specialty automated information processing systems.',
+    description: 'Graduated from school',
     details: [],
   },
   {
-    start: '2017',
-    end: '2020',
+    start: '2021',
+    end: '2024',
+    degree: 'Secondary Vocational Education',
+    school: 'Minsk State Gymnasium-College of Arts',
+    city: 'Minsk',
+    description: 'Graphic design',
+    details: [],
+  },
+  {
+    start: '2024',
+    end: '2025',
+    degree: 'Incomplete Higher Education',
+    school: 'Belarusian State University of Culture and Arts',
+    city: 'Minsk',
+    description: 'Faculty of Artistic Culture, Decorative and Applied Arts.',
+    details: [],
+  },
+  {
+    start: '2025',
+    end: '2030',
+    degree: 'Incomplete Higher Education',
+    school:
+      'Saint Petersburg State University of Industrial Technologies and Design',
+    city: 'Saint Petersburg',
+    description:
+      'Institute of Information Technology and Automation, Applied Informatics in Design.',
+    details: [],
+  },
+  {
+    start: '2020',
+    end: '2021',
     degree: 'Additional Education',
-    school: 'IT-Academy',
+    school: 'Arttess',
     city: 'Minsk',
     description: 'Сourse graduate:',
-    details: [
-      'Web site development using HTML, CSS and JS (2017 year)',
-      'C # programming (2019 year)',
-      'Angular and React for development web-application (2020 year)',
-    ],
+    details: ['Preparation for admission to architecture (2020-2021 years)'],
   },
 ];

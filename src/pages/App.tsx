@@ -4,7 +4,7 @@ import {
 } from '../core/context/ProjectContext';
 import {
   EditModalProvider,
-  useEditModalContext,
+  // useEditModalContext,
 } from '../core/context/EditModalContext';
 import './style.scss';
 
@@ -20,15 +20,15 @@ import {
   Summary,
 } from '../components';
 import {
-  EditModal,
+  // EditModal,
   DownloadPdfButton,
-  ButtonEditModal,
-  ImportJsonButton,
-  ExportJsonButton,
-  DragModeToggle,
+  // ButtonEditModal,
+  // ImportJsonButton,
+  // ExportJsonButton,
+  // DragModeToggle,
   SortableSection,
 } from '../common/components';
-import ResetCacheButton from '../common/components/ResetCacheButton';
+// import ResetCacheButton from '../common/components/ResetCacheButton';
 import {
   DndContext,
   closestCenter,
@@ -45,19 +45,19 @@ import { EMPTY_STRING, SECTION_COMPONENTS } from '@constants';
 const AppContent = () => {
   const {
     cvData,
-    setCvData,
+    // setCvData,
     isDragMode,
-    setIsDragMode,
+    // setIsDragMode,
     leftOrder,
     rightOrder,
     isMobile,
     handleDragEnd,
   } = useProjectContext();
-  const { isModalOpen, openModal } = useEditModalContext();
+  // const { isModalOpen, openModal } = useEditModalContext();
 
-  const onClickHandler = () => {
-    openModal(cvData);
-  };
+  // const onClickHandler = () => {
+  //   openModal(cvData);
+  // };
 
   const sensors = useSensors(
     useSensor(PointerSensor, { activationConstraint: { distance: 5 } }),
@@ -72,7 +72,7 @@ const AppContent = () => {
               <div className='body-resume d-flex'>
                 <div className='button-container'>
                   <DownloadPdfButton />
-                  <ButtonEditModal onClickHandler={onClickHandler} />
+                  {/* <ButtonEditModal onClickHandler={onClickHandler} />
                   <ImportJsonButton onImport={setCvData} />
                   <ExportJsonButton data={cvData} />
                   {!isMobile && (
@@ -81,7 +81,7 @@ const AppContent = () => {
                       onToggle={() => setIsDragMode((v) => !v)}
                     />
                   )}
-                  <ResetCacheButton />
+                  <ResetCacheButton /> */}
                 </div>
                 <div
                   className='preview-container position-relative'
@@ -191,7 +191,7 @@ const AppContent = () => {
           </div>
         </section>
       </main>
-      {isModalOpen && <EditModal />}
+      {/* {isModalOpen && <EditModal />} */}
     </section>
   );
 };

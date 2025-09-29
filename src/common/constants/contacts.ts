@@ -4,7 +4,7 @@ export const CONTACTS = {
     state: 'HM',
     zip: '220002',
   },
-  phone: '375336362168',
-  email: 'paulalexeev10@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/veeskela/',
+  phone: '+375299670777',
+  email: 'margi.zaharova@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/margo-zaharova-a919ab375',
 };
