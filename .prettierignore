@@ -1,0 +1,11 @@
+build
+src/i18n/locales/**
+**/*.json
+**/*.md
+**/*.svg
+**/*.jpg
+**/*.jpeg
+**/*.png
+**/*.scss
+src/assets/*
+stats.html
